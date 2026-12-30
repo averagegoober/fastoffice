@@ -1,0 +1,12 @@
+target/
+.venv/
+__pycache__/
+*.pyd
+*.so
+.pytest_cache/
+.local/
+*.whl
+.ruff_cache/
+fuzz/corpus/
+fuzz/artifacts/
+dist/
