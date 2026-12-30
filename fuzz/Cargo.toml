@@ -1,0 +1,17 @@
+[package]
+name="fastoffice-fuzz"
+version="0.0.0"
+edition="2021"
+publish=false
+[package.metadata]
+cargo-fuzz=true
+[dependencies]
+libfuzzer-sys="0.4"
+fastoffice={path=".."}
+[[bin]]
+name="open"
+path="fuzz_targets/open.rs"
+test=false
+doc=false
+bench=false
+
